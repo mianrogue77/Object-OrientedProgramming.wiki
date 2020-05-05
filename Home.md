@@ -1,0 +1,1 @@
+El motivo de este repositorio es consignar todo el conocimiento adquirido sobre programación orientada a objetos POO y todo lo relacionado con este tema (Object-orient programming - OOP - en Ingles).
